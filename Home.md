@@ -23,7 +23,7 @@ invaders are reduced in number (from being shot).
 **Alex:**
 The four green barriers should diminish every time they are shot by both the invaders
 and the defender/player.
-Module code &
+
 
 
 
