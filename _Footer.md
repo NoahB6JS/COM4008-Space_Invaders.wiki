@@ -1,4 +1,4 @@
-**# Problems and development:**
+# Problems and development:
 
 The invader spacing is off and look crammed together.
 It doesn't match with the original game.
