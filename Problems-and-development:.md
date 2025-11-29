@@ -1,1 +1,14 @@
-dfe
+# Problems and development:
+
+The invader spacing is off and look crammed together.
+It doesn't match with the original game.
+To fix, I need to increase the invader.x spacing to create a larger gap.
+
+**Originally:**
+
+<img width="433" height="374" alt="Invader spacing problem" src="https://github.com/user-attachments/assets/6774bc99-6d7b-49a3-b3b1-e06b3d258e3c" />
+
+**After:**
+
+<img width="488" height="333" alt="Screenshot 2025-11-26 at 12 19 26" src="https://github.com/user-attachments/assets/7d15c7a1-f78d-438b-ba44-3b81d0d1bdaf" />
+
