@@ -3,7 +3,8 @@
 ## Basic UIs in-game:
 
 ### Welcome UI:
-
+- At the moment very basic and a few visual errors with the text of centre but can be fixed in earlier development.
+- Uses the space image as the backgroudn with pygames built in font.
 <img width="499" height="529" alt="Screenshot 2025-11-29 104423" src="https://github.com/user-attachments/assets/fa0ed330-96f2-4760-a84d-f547522efbe3" />
 
 ### New level UI:
