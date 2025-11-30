@@ -23,6 +23,7 @@
 
 ### Updated HUD
 - Now the screen displays the players lives and the current level
+- Ive placed both variables in th top corners of the screen for best view and a white font to highlight over the black starry background.
 
 <img width="492" height="518" alt="Screenshot 2025-11-30 112143" src="https://github.com/user-attachments/assets/4b4c134c-dfd7-4121-9e16-6f755ca90ff9" />
 
