@@ -20,3 +20,9 @@
 - Render does not include the barriers or defender.
 
 <img width="500" height="528" alt="Screenshot 2025-11-29 104611" src="https://github.com/user-attachments/assets/29ed68ba-e1ed-424f-8f3e-fed964240ba3" />
+
+### Updated HUD
+- Now the screen displays the players lives and the current level
+
+<img width="492" height="518" alt="Screenshot 2025-11-30 112143" src="https://github.com/user-attachments/assets/4b4c134c-dfd7-4121-9e16-6f755ca90ff9" />
+
