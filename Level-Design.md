@@ -1,6 +1,6 @@
 # Level Design
 
-## Requirments:
+## Requirements:
 * Level difficulty increases per level
 * array of invaders need to get more challengig, eg. Invader type shows up as levels increase and alien type decrease (easiest).
 * Simplified code, not as many lines and not smelly.
