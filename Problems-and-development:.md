@@ -12,3 +12,7 @@ To fix, I need to increase the invader.x spacing to create a larger gap.
 
 <img width="488" height="333" alt="Screenshot 2025-11-26 at 12 19 26" src="https://github.com/user-attachments/assets/7d15c7a1-f78d-438b-ba44-3b81d0d1bdaf" />
 
+## Invader bullet problem:
+- As you can see in the image the bullets are getting blitted instantly as the invader moves and they arent moving far as the speed for the bullets were very low. This issue erose because I was appending the individual invader bullet types to the invaders bu the variables were wrong.
+
+<img width="499" height="528" alt="Screenshot 2025-11-30 120527" src="https://github.com/user-attachments/assets/1be10bcb-36fa-47b1-ba17-0446c47c6965" />
