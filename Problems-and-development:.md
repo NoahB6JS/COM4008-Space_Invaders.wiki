@@ -33,7 +33,7 @@ Here you can see what happened 2 seconds into running the game:
 
 <img width="495" height="385" alt="Screenshot 2025-12-02 171854" src="https://github.com/user-attachments/assets/813a186e-ea10-4da4-a6de-70d00b13bd9d" />
 
-The code for this is: 
+**The code for this is: **
 
                 _if self.level >= 3:_
                     _if row < 1:_
@@ -58,4 +58,18 @@ The code for this is:
                 inv.speed = 1 + self.level * 0.01  
                 self.invaders.append(inv)
 
-- 
+**This is what it was before:**
+
+            _for r in range(ROWS):_
+               _for c in range(COLS):_
+                
+                _x = START_X + c * SPACING_X_
+                _y = START_Y + r * SPACING_Y_
+                _inv_type = pick_invader_type(self.level)_
+                _types = INVADER_TYPES[inv_type]_
+                _inv = Invader(x,y,types["img"],40, 40,types["health"],types["bullet_speed"],types["points"],types["fire_rate"])_
+                _inv.speed = config["speed"]_
+                _self.invaders.append(inv)_
+
+- The difference is how th levels were planned out. Now they are structured more realistic because its just plotted row by row inserting a certain incader depending on the amount of rows and the postion in the row loop.
+- Before, the code was instantiating the invader object by passing in the types of invader it had selected through the 'choose invader function' which chose an invader depending on its probability of it being chosen but now they're chosen by row and level - this cut down the code by removing an entire function.
