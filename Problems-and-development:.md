@@ -21,6 +21,10 @@ To fix, I need to increase the invader.x spacing to create a larger gap.
 
 - As levels surpase the 5th level the invaders misberhave and fall right of the screen. 
 
-Here you can see what happened 2 secomnds into running the game:
+Here you can see what happened 2 seconds into running the game:
 
 <img width="495" height="489" alt="Screenshot 2025-12-01 201838" src="https://github.com/user-attachments/assets/e2021830-0e1f-49da-87a1-a9c421f45f1f" />
+
+##Invader sequnce problem:
+
+- Hvaing not read the requirments properly
