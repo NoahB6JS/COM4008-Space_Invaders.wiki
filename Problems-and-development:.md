@@ -32,3 +32,30 @@ Here you can see what happened 2 seconds into running the game:
 - Here you can see that on level 1 it looks more similar to the original game with rows filled with the same invader:
 
 <img width="495" height="385" alt="Screenshot 2025-12-02 171854" src="https://github.com/user-attachments/assets/813a186e-ea10-4da4-a6de-70d00b13bd9d" />
+
+The code for this is: 
+
+                _if self.level >= 3:_
+                    _if row < 1:_
+                        _inv_type = "invader"  _
+                _elif row < 3:_
+                    _inv_type = "squid"_
+                _else:_
+                  _inv_type = "alien"_
+                
+                _types = INVADER_TYPES[inv_type]_
+            
+                _inv = Invader(_
+                    _x, y,_
+                    _types["img"],_
+                    _l=40, h=40,_
+                    _health=types["health"],_
+                    _bullet_speed=types["bullet_speed"],_
+                    _point_value=types["points"],_
+                    _fire_rate=types["fire_rate"]_
+            _)_
+            
+                inv.speed = 1 + self.level * 0.01  
+                self.invaders.append(inv)
+
+- 
