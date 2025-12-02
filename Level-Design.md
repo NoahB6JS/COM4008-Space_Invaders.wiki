@@ -28,7 +28,7 @@ Invaders chosen from the dictionary and scrambled across the array, the common i
 
 * The Invader is the hardest type, followed by the squid then the alien. The alien is the most common invader to spawn so the invader array will be mostly made up of them at the start followed by some squid but as the game progresses the chances of an invader will increase.
 
-* Below shows the difference in selection as level += 1:
+* Below shows the difference in selection as level += 5:
 
 **Level 1:**
 * Mainly aliens and some squid
