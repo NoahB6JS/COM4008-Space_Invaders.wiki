@@ -25,6 +25,10 @@ Here you can see what happened 2 seconds into running the game:
 
 <img width="495" height="489" alt="Screenshot 2025-12-01 201838" src="https://github.com/user-attachments/assets/e2021830-0e1f-49da-87a1-a9c421f45f1f" />
 
-##Invader sequnce problem:
+## Invader sequnce problem:
 
-- Hvaing not read the requirments properly
+- Having not read the requirements properly, the invaders have ho be in there equal lines, where by invaders where ranodmly formated but equal to the levels difficulty. I changed this by writing them at just a row of invader and each row increases in difficulty of invader as you go through the levels. By level 3 the top row should have the hard invader slowly coming in has each level goes on.
+
+- Here you can see that on level 1 it looks more similar to the original game with rows filled with the same invader:
+
+<img width="495" height="385" alt="Screenshot 2025-12-02 171854" src="https://github.com/user-attachments/assets/813a186e-ea10-4da4-a6de-70d00b13bd9d" />
