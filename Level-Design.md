@@ -22,7 +22,7 @@ _**"invader": {**_
 Create a function which generates the invader layout for the level. 
 Invaders chosen from the dictionary and scrambled across the array, the common invaders decreases as level progress and the more challenging ones with more health increase.
 
-## Invader formation:
+## Former invader formation:
 
 * As levels increase so does the variation of invaders. Instead of using an extra file or array for the level formation, i've coded an algorithm which * generates the collection of invaders per level so the difficulty increases. 
 
@@ -40,3 +40,19 @@ Invaders chosen from the dictionary and scrambled across the array, the common i
 * 2 new rows of invaders have been added to make it more challenging for the user
 
 <img width="494" height="517" alt="Screenshot 2025-12-01 200350" src="https://github.com/user-attachments/assets/100026e7-3d0c-4f3c-83a4-c8614a6e42d9" />
+
+## New invader formation:
+
+- The former code had to be change due to the requirments not being reached. Its specifed that the invaders have to be in their rows and as of before they were all randomly placed.
+
+The new code is only in development but this is it as of 03/12/2025:
+
+_def get_level_config(self): #level calc for invader sequqnce_
+        _level = self.level #attribute of game starts at 1_
+        _config = {}_
+        _config["speed"] = 0.5 + (level * 0.00005)_
+        _config["enemy_fire_rate"] = 0.001 + (level * 0.0003)_
+        _config["rows"] = min(5 + level // 2, 10)_
+        _return config_
+
+- This method is ran at the start of the drawring of invaders funtcion. It gets the stats for each invader attribute using the level variable as a count to the stats to change the difficulty as the game runs. For example, you can see that the amount of rows would increase for every 2 levels.
