@@ -45,6 +45,8 @@ Invaders chosen from the dictionary and scrambled across the array, the common i
 
 - The former code had to be change due to the requirments not being reached. Its specifed that the invaders have to be in their rows and as of before they were all randomly placed.
 
+<img width="490" height="333" alt="Screenshot 2025-12-03 165633" src="https://github.com/user-attachments/assets/235c8983-05a9-4bb1-a527-ca6c3c619c7c" />
+
 The new code is only in development but this is it as of 03/12/2025:
 
 _def get_level_config(self): #level calc for invader sequqnce_
