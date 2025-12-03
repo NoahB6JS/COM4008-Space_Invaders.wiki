@@ -71,7 +71,7 @@ Here you can see what happened 2 seconds into running the game:
                 _inv.speed = config["speed"]_
                 _self.invaders.append(inv)_
 
-- The difference is how th levels were planned out. Now they are structured more realistic because its just plotted row by row inserting a certain incader depending on the amount of rows and the postion in the row loop.
+- The difference is how the levels were planned out. Now they are structured more realistic because its just plotted row by row inserting a certain incader depending on the amount of rows and the postion in the row loop.
 - Before, the code was instantiating the invader object by passing in the types of invader it had selected through the 'choose invader function' which chose an invader depending on its probability of it being chosen but now they're chosen by row and level - this cut down the code by removing an entire function.
 
 
