@@ -1,6 +1,10 @@
 
 # Player code documentation:
 
+##Invader shotting and speed increase:
+
+<img width="978" height="238" alt="Screenshot 2025-12-06 140732" src="https://github.com/user-attachments/assets/87c1bbcb-0354-4df4-8757-b819a944088d" />
+
 ## Bullet mechanism:
 
 <img width="477" height="346" alt="image" src="https://github.com/user-attachments/assets/7296d697-7122-4c30-bc9d-080e891e6737" />
