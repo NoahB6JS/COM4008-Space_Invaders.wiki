@@ -13,6 +13,6 @@
 
 <img width="531" height="110" alt="image" src="https://github.com/user-attachments/assets/5bc4ffe9-6dc8-46ef-8786-33f3439e2a14" />
 
-Player movement mechanism:
+## Player movement mechanism:
 
 <img width="525" height="78" alt="image" src="https://github.com/user-attachments/assets/85df9a99-4c43-4165-9313-cbcaff6ecf99" />
