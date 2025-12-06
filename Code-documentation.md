@@ -7,3 +7,7 @@
 ## Player firing bullet:
 
 <img width="665" height="56" alt="image" src="https://github.com/user-attachments/assets/b9a8b401-180c-41ae-90de-9f65d37bfc69" />
+
+##Blitting player to screen:
+
+<img width="531" height="110" alt="image" src="https://github.com/user-attachments/assets/5bc4ffe9-6dc8-46ef-8786-33f3439e2a14" />
