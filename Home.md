@@ -2,6 +2,8 @@
 ***
 #COM4008-Space_Invaders wiki!
 
+# Introduction:
+
 ## Requirements and roles:
 
 ### Programming requirements 1:
@@ -24,6 +26,22 @@ invaders are reduced in number (from being shot).
 The four green barriers should diminish every time they are shot by both the invaders
 and the defender/player.
 
+
+# Method:
+
+The approach we took was to have the backbone of the project as the game assets folder which we have seperate to the other code. This file included all classes besides the game class. Having this approach creates an easier process of refactoring the code, keeping it clean and tidy and beaing able to read the code having all the invader and play attributes in one place, On top of the classes this file has the media files eg. sounds and images, so we know exactly where to add new images and sound to to make edits. Originally the vode was in one file but as you progress to the ending of coding we were able to clean it up and make it lessy "smelly".
+
+In the main.py file we kept the game loop, which would in some sense would control all the code & be the centre to the program. We want to keep this file as clean as possible but being the file where eveyrhting started it still has a lot of unnecessary code which is getting cleaned, simplified and stored in the right place.
+
+# Results:
+
+The game has progressive game play with increased difficulty as the levels progress, adding new, faster shooting & stronger (more health) invaders. The levels are very similar as they go on and very repetative.
+
+
+# Limitations:
+
+- The file is quite large as the game class is full of methods.
+- It doesnt have a UFO feature which was part of the plan.
 
 
 
