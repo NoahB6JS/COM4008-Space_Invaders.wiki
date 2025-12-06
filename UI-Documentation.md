@@ -7,11 +7,13 @@
 - Uses the space image as the backgroudn with pygames built in font.
 <img width="499" height="529" alt="Screenshot 2025-11-29 104423" src="https://github.com/user-attachments/assets/fa0ed330-96f2-4760-a84d-f547522efbe3" />
 
-### New level UI:
-
-
-
 ### Game over UI:
+
+<img width="447" height="381" alt="Screenshot 2025-12-06 141949" src="https://github.com/user-attachments/assets/d136bcdb-c2dd-4592-8e45-6b9a45fabdd6" />
+
+### New level screen:
+
+<img width="486" height="454" alt="Screenshot 2025-12-06 142349" src="https://github.com/user-attachments/assets/e5d96b03-5d4c-4025-b404-0ed091939d3e" />
 
 ### In Game:
 
@@ -27,7 +29,7 @@
 
 <img width="492" height="518" alt="Screenshot 2025-11-30 112143" src="https://github.com/user-attachments/assets/4b4c134c-dfd7-4121-9e16-6f755ca90ff9" />
 
-###UI with lives on display
+### UI with lives on display
 
 The new UI shows the user how many live sit has, blitted in the same method as the score and level.
 There is also the playe icon at the bottom added in now.
