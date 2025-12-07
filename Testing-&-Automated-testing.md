@@ -16,6 +16,8 @@ The function 'TestInvader' tests the code to see if the invader will get removed
 
 **OUTPUT:**
 
+- By running this code in the terminal the test was able to carry out the one specific test method in my testing file:_python -m pytest test_game.py::TestInvader::test_take_damage___
+
 <img width="1422" height="139" alt="Screenshot 2025-12-07 172620" src="https://github.com/user-attachments/assets/a10c72e6-71be-4d48-9a01-42fcb541e06c" />
 
 **This suggests the test ran and passed succefully without any crashes, confirming the taking damage mechanism works perfectly.**
