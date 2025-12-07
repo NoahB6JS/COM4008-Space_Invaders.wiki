@@ -13,23 +13,14 @@
 
 Here is the exception handling:
 
-_check_files = ["Media/player.png", "Media/invader.png", "Media/alien.png",_
-               _"Media/squid.png", "Media/ufo.png", "Media/bg.png",_
-                _"Media/sound/soundtrack.wav","Media/sound/laser.wav"]_
-
-_for file in check_files:_
-    _try:_
-        _if file[-3:] == "png": #CHecks files extension_
-            _file = pygame.image.load(file)_
-        _else:_
-            _file = pygame.mixer.Sound(file)_
-    _except Exception as e:_
-        _print(f"ERROR LOADING MEDIA: {file}: {e}") #error message if file not found_
-        _pygame.quite()_
-        _sys.exit()_
-
+<img width="575" height="314" alt="Screenshot 2025-12-07 163044" src="https://github.com/user-attachments/assets/429b8baa-fcb7-4684-b265-c1ee106b5d82" />
 
 To test this works I removed one of the images from the media file and ran the code
 Expecting the code to run the error, which it proceeded to do.
 
 **OUTPUT:** ERROR LOADING MEDIA: Media/sound/soundtrack.wav: Unsupported image format
+
+### Game loop error handling:
+
+- Exception handling checks if eveything in the main game loop works as it should.
+- Only problem is as its a large bunch of code it wont say which method istelf that doesnt work.
