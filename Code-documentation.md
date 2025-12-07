@@ -3,6 +3,10 @@
 
 ## Requirement 1 code:
 
+
+
+## Requirement 2 code:
+
 ### Code that moves the invaders from side to side:
 
 <img width="969" height="276" alt="Screenshot 2025-12-07 160403" src="https://github.com/user-attachments/assets/5cd680ba-eefe-4e07-bec0-f12cbc6bec50" />
@@ -22,9 +26,6 @@
 
 <img width="821" height="228" alt="Screenshot 2025-12-07 161035" src="https://github.com/user-attachments/assets/ce2846bb-c313-4108-9136-478e7e7dce52" />
 
-
-
-## Requirement 2 code:
 
 
 
