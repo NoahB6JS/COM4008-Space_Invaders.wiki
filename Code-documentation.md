@@ -3,6 +3,14 @@
 
 ## Requirement 1 code:
 
+### Player movement:
+
+<img width="417" height="162" alt="Screenshot 2025-12-07 161553" src="https://github.com/user-attachments/assets/32b9cec4-47b3-4b95-afb9-a60234ff2783" />
+
+### Object instantation:
+
+<img width="663" height="460" alt="Screenshot 2025-12-07 161618" src="https://github.com/user-attachments/assets/404c325f-9909-4c9c-a59b-2c31a0b74ccf" />
+
 
 
 ## Requirement 2 code:
