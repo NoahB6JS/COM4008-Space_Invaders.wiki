@@ -12,9 +12,17 @@ The function 'TestInvader' tests the code to see if the invader will get removed
 
 **This tests that the 'take_damage' method makes the invader health decrease properly and when the invaders health is == 0, it only ouputs True - confirming the enemy mechanics work properly.**
 
-<img width="947" height="298" alt="Screenshot 2025-12-07 170626" src="https://github.com/user-attachments/assets/98021379-0459-4a2c-976a-13660d42edc3" />
+<img width="926" height="363" alt="Screenshot 2025-12-07 172523" src="https://github.com/user-attachments/assets/df4b2db5-7526-4aea-af83-4dce67f7561c" />
 
-## Exception handling:
+**OUTPUT:**
+
+<img width="1422" height="139" alt="Screenshot 2025-12-07 172620" src="https://github.com/user-attachments/assets/a10c72e6-71be-4d48-9a01-42fcb541e06c" />
+
+**This suggests the test ran and passed succefully without any crashes, confirming the taking damage mechanism works perfectly.**
+
+
+## Exception
+ handling:
 
 ### Media files test
 
