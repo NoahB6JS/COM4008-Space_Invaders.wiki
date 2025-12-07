@@ -1,13 +1,15 @@
 
 # Player code documentation:
 
-##Requirement 1 code:
+## Requirement 1 code:
 
 
-##Requirement 2 code:
+## Requirement 2 code:
 
 
-##Requirement 3 code:
+
+
+## Requirement 3 code:
 
 <img width="978" height="238" alt="Screenshot 2025-12-06 140732" src="https://github.com/user-attachments/assets/87c1bbcb-0354-4df4-8757-b819a944088d" />
 
