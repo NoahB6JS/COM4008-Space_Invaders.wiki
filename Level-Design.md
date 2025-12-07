@@ -58,3 +58,9 @@ _def get_level_config(self): #level calc for invader sequqnce_
         _return config_
 
 - This method is ran at the start of the drawring of invaders funtcion. It gets the stats for each invader attribute using the level variable as a count to the stats to change the difficulty as the game runs. For example, you can see that the amount of rows would increase for every 2 levels.
+
+## Level complete:
+
+- When a level is complete the user is told via the Level complete screen which tells the user what level they have won and with how many points. This adds as a break and gives the program to re-draw the invaders back to their original & resetting the variables like lives.
+
+<img width="672" height="420" alt="Screenshot 2025-12-07 125600" src="https://github.com/user-attachments/assets/b797e1a3-655e-4dca-9f46-96118afb63c8" />
