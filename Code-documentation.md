@@ -34,12 +34,11 @@
 
 <img width="821" height="228" alt="Screenshot 2025-12-07 161035" src="https://github.com/user-attachments/assets/ce2846bb-c313-4108-9136-478e7e7dce52" />
 
-
+<img width="978" height="238" alt="Screenshot 2025-12-06 140732" src="https://github.com/user-attachments/assets/87c1bbcb-0354-4df4-8757-b819a944088d" />
 
 
 ## Requirement 3 code:
 
-<img width="978" height="238" alt="Screenshot 2025-12-06 140732" src="https://github.com/user-attachments/assets/87c1bbcb-0354-4df4-8757-b819a944088d" />
 
 ## Bullet mechanism:
 
