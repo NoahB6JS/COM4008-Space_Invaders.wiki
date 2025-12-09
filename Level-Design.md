@@ -2,11 +2,11 @@
 
 ## Requirements:
 * Level difficulty increases per level
-* array of invaders need to get more challengig, eg. Invader type shows up as levels increase and alien type decrease (easiest).
+* array of invaders need to get more challenging, eg. Invader type shows up as levels increase and alien type decrease (easiest).
 * Simplified code, not as many lines and not smelly.
 * Levels arent finite and keep on going until the user looses all lives.
 
-## Plan:
+## First plan:
 
 Use an algorithm instead of a dictionary for each level. 
 A dictionary for 10 levels would be very long in comparison to a level algorithm which is infinite and uses less lines of code.
@@ -41,7 +41,7 @@ Invaders chosen from the dictionary and scrambled across the array, the common i
 
 <img width="494" height="517" alt="Screenshot 2025-12-01 200350" src="https://github.com/user-attachments/assets/100026e7-3d0c-4f3c-83a4-c8614a6e42d9" />
 
-## New invader formation:
+## New invader formation & Plan:
 
 - The former code had to be change due to the requirments not being reached. Its specifed that the invaders have to be in their rows and as of before they were all randomly placed.
 
@@ -64,3 +64,8 @@ _def get_level_config(self): #level calc for invader sequqnce_
 - When a level is complete the user is told via the Level complete screen which tells the user what level they have won and with how many points. This adds as a break and gives the program to re-draw the invaders back to their original & resetting the variables like lives.
 
 <img width="672" height="420" alt="Screenshot 2025-12-07 125600" src="https://github.com/user-attachments/assets/b797e1a3-655e-4dca-9f46-96118afb63c8" />
+
+## Additions to the level design:
+
+- The old game version never had a way of viewing any previous scoares on the game. By including a high score saving system using a txt file, you can now see your highest score on the local device. In further versions a feature where the game would show a worldwide leaderboard so everyone can view the highest scores in the game on a server.
+
