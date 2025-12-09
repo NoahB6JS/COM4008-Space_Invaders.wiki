@@ -2,7 +2,7 @@
 
 ## Flow chart: visual of important features when the game is run
 
-- This diaplsy the flow of how the system works between all the modules being run to produce what you see on the screen.
+- This displays the flow of how the system works between all the modules being run to produce what you see blitted on the screen.
 
 <img width="358" height="657" alt="Screenshot 2025-12-09 153540" src="https://github.com/user-attachments/assets/35aae0c1-a634-43bf-8f41-12925bc5003c" />
 
