@@ -56,3 +56,12 @@ Expecting the code to run the error, which it proceeded to do.
 - Exception handling checks if eveything in the main game loop works as it should.
 - Only problem is as its a large bunch of code it wont say which method istelf that doesnt work.
 
+
+# Bug list:
+
+
+# Functional testing:
+
+# edge case testing:
+
+
