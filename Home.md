@@ -4,6 +4,21 @@
 
 # Introduction:
 
+Documentation mark: Documentation and Testing (40%)
+For your chosen requirement of your chosen codebase, you are required to document the progress you
+make towards the solution. Requirements are designed to have individual components so they can be
+worked on and tested independently. However, to present a fully finished working game at the end, you will
+also need to connect your code to the code written for the other requirements. So, allow time near the end
+of the process for harmonising your solutions to work together.
+
+You should make regular commits to your team GitHub repository, to show progress on writing the code,
+as well as testing this. Your team should make use of the ‘wiki’ and ‘issues’ features to document your
+progress. For submission purposes you will be required to document which team member was assigned to
+each requirement. For this component you will be scored as a team (so you all receive the same mark for
+this component, unless there is a compelling reason to award different marks here). For the development
+and demonstration components, you will be marked individually on your work.
+
+
 ## Requirements and roles:
 
 ### Programming requirements 1:
