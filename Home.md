@@ -57,6 +57,8 @@ The game has progressive game play with increased difficulty as the levels progr
 
 - The file is quite large as the game class is full of methods.
 - It doesnt have a UFO feature which was part of the plan.
+- No powerups to be colected to make the player have an advantage. should be added in later model.
+- Online game leaderboard not available to display, only local computer designed scoring.
 
 
 
