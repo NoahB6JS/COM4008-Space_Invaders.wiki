@@ -69,3 +69,7 @@ _def get_level_config(self): #level calc for invader sequqnce_
 
 - The old game version never had a way of viewing any previous scoares on the game. By including a high score saving system using a txt file, you can now see your highest score on the local device. In further versions a feature where the game would show a worldwide leaderboard so everyone can view the highest scores in the game on a server.
 
+- Here is the txt file being created or loaded to store any data if valuable: 
+
+<img width="1056" height="346" alt="Screenshot 2025-12-09 154701" src="https://github.com/user-attachments/assets/fa750663-17b0-44c7-855c-214c3e9231dd" />
+
