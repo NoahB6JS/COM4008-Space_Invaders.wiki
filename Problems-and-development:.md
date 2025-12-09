@@ -74,6 +74,19 @@ Here you can see what happened 2 seconds into running the game:
 - The difference is how the levels were planned out. Now they are structured more realistic because its just plotted row by row inserting a certain incader depending on the amount of rows and the postion in the row loop.
 - Before, the code was instantiating the invader object by passing in the types of invader it had selected through the 'choose invader function' which chose an invader depending on its probability of it being chosen but now they're chosen by row and level - this cut down the code by removing an entire function.
 
+# Newly added features:
+
+## Pause screen:
+
+- I added a feature so the code now pauses when the 'P' key is pressed.
+
+## High score:
+
+- Now so the user can see their highest score before they play the game and is saved in a file on their local device.
+- A file is created if not already existing to be written over only if the score is bigger than the stored number in the file.
+- The highest score is blited on to the start screen before they play.
+
+
 
 
 
