@@ -4,7 +4,12 @@
 * Level difficulty increases per level
 * array of invaders need to get more challenging, eg. Invader type shows up as levels increase and alien type decrease (easiest).
 * Simplified code, not as many lines and not smelly.
-* Levels arent finite and keep on going until the user looses all lives.
+* Levels aren't finite and keep on going until the user looses all lives.
+
+## Invader changes by level:
+* The invader array will increase in speed as they are shot one by one. Their speed attribute will increase by:  '_0.5 + (level * 0.00005)_'.
+* Their y level gets closer to the player making it harder to escape the bullets.
+
 
 ## First plan:
 
