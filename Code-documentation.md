@@ -1,6 +1,200 @@
 
 # Player code documentation:
 
+## Classes:
+
+### Game class: 
+
+- The Game class creates the window, sets up the player, enemies, score, level, and all game lists, and prepares everything needed before the game loop starts.
+
+      def __init__(self):
+
+        self.level=1 
+
+        self.score=0 
+
+        self.invaders = [] 
+
+        self.enemy_bullets = [] 
+
+        self.player_bullets = [] 
+
+        self.font = pygame.font.Font(None,32) 
+
+        self.FPS=60 
+
+        self.clock = pygame.time.Clock() 
+
+        self.SCREEN_HEIGHT=500 
+
+        self.SCREEN_WIDTH=500 
+
+        self.screen = pygame.display.set_mode([self.SCREEN_WIDTH, self.SCREEN_HEIGHT]) 
+
+        self.high_score = self.load_high_score() 
+
+        self.player_width=40 
+
+        self.player_height=40 
+
+
+        self.player = Defender(  
+
+        x=self.SCREEN_WIDTH // 2 - self.player_width // 2, 
+
+        y=self.SCREEN_HEIGHT - self.player_height - 20, 
+
+        img=player_img, 
+
+        l=self.player_width, 
+
+        h=self.player_height, 
+
+        cooldown=20 - self.level //5)
+
+### Actor class:
+
+- The Actor class represents a game object with a position, size, image, movement speed, direction, and a cooldown timer. It also has a rectangle for collision, and the update() method keeps that rectangle matched to its current position.
+
+class Actor: 
+
+    def __init__(self,x,y,img,l,h,speed,direction,cooldown_counter): 
+
+        self.x = x 
+
+        self.y = y 
+
+        self.img = pygame.transform.scale(img, (l, h)) 
+
+        self.l = l 
+
+        self.h = h 
+
+        self.rect = pygame.Rect(self.x, self.y, self.l, self.h) 
+
+        self.speed = speed 
+
+        self.direction = direction 
+
+        self.cooldown_counter = cooldown_counter  
+
+ 
+
+    def update(self): 
+
+        self.rect.topleft = (self.x, self.y)
+
+
+### Invader class:
+
+- The Invader class is an enemy that moves side to side, can shoot bullets based on a random fire rate, and has health that decreases when hit. It inherits movement and positioning from the Actor class, adds its own stats like health and points and draws itself on the screen.
+
+class Invader(Actor): 
+
+    def __init__(self, x, y, img, l, h, health, bullet_speed, point_value, fire_rate): #invader specific attributes 
+
+ 
+
+        super().__init__(x, y, img, l, h, speed=1, direction=1, cooldown_counter=0) # inherited attributes 
+
+        self.point_value = point_value 
+
+        self.health = health 
+
+        self.bullet_speed = bullet_speed 
+
+        self.fire_rate = fire_rate 
+
+ 
+
+    def move(self): #move the invader by its direction x the speed 
+
+        self.x += self.speed * self.direction 
+
+        self.update() 
+
+ 
+
+    def chance_of_shot(self): 
+
+        if random.random() < self.fire_rate: # shooting mechanism by fire rate 
+
+            return Bullet(self.x + self.l//2 , self.y + self.h, 4, 10, self.bullet_speed, "enemy") #(x,y,l,h,speed,owner) 
+
+        return None 
+
+     
+
+    def take_damage(self): 
+
+        self.health -= 1 #decrease health by 1 
+
+        return self.health <= 0 #returns True to indicated invader death 
+
+     
+
+     
+
+    def draw(self, screen): 
+
+        screen.blit(self.img, (self.x, self.y)) #draws invader on screen - x,y pos 
+
+ 
+
+ 
+
+    def invader_shooting(self): 
+
+        for inv in self.invaders: 
+
+            bullet = inv.chance_of_shot() #check if invader has been hit by bullet 
+
+            if bullet: 
+
+                self.enemy_bullets.append(bullet) 
+
+                invader_shoot_sound.play() 
+
+                 
+
+    def shoot(self): 
+
+        return self.chance_of_shot()
+
+
+
+# Bullet class:
+
+- The Bullet class represents a moving projectile fired by the player or enemies. It stores its position, size, speed, and owner, and its 'update()' method moves it and keeps its collision rectangle aligned.
+
+class Bullet: 
+
+    def __init__(self, x, y, w, h, speed, owner): 
+
+        self.x = x 
+
+        self.y = y 
+
+        self.width = w 
+
+        self.height = h 
+
+        self.speed = speed 
+
+        self.owner = owner 
+
+        self.rect = pygame.Rect(self.x, self.y, w, h) 
+
+ 
+
+    def update(self): 
+
+        self.y += self.speed 
+
+        self.rect.topleft = (self.x, self.y) 
+
+ 
+
 ## Requirement 1 code:
 
 ### Player movement:
