@@ -6,7 +6,7 @@
 
 ## Pytest:
 
-### **1)**
+### **1)** Testing take damage mechanism
 The first test was using the pytest package. I wanted to use it by inserting data into attributes and see how the code would deal with it.
 
 The function 'TestInvader' tests the code to see if the invader will get removed after loosing 3 lives, it does this by asserting one less life each time and does a check each time to see if it allows it.
@@ -23,7 +23,7 @@ The function 'TestInvader' tests the code to see if the invader will get removed
 
 **This suggests the test ran and passed succefully without any crashes, confirming the taking damage mechanism works perfectly.**
 
-### 2)
+### 2) Health decrease test
 
 The second test was to test if the player takes damage correctly when the health is manualy inserted:
 
