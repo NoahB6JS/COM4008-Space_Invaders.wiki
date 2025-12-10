@@ -29,9 +29,12 @@ The second test was to test if the player takes damage correctly when the health
 
 <img width="564" height="203" alt="Screenshot 2025-12-07 182459" src="https://github.com/user-attachments/assets/3d27ab4f-e7aa-4171-8f20-ece08e6b0e46" />
 
+
 **OUTPUT:**
 
 <img width="1415" height="139" alt="Screenshot 2025-12-07 182510" src="https://github.com/user-attachments/assets/0a735bc5-69ef-428b-b322-5c163963c49a" />
+
+**This suggests the test ran and passed successfully without any crashes because it says 1 passed in all green suggesting the one test is correct, confirming the taking damage mechanism works perfectly.**
 
 ## Exception
  handling:
