@@ -62,6 +62,60 @@ Expecting the code to run the error, which it proceeded to do.
 
 # Bug list:
 
+## Image & Sound not loading:
+
+**Problem:** The file names used for the images and sound were different to the names being used to call them in the code, meaning i'd get an error every time I ran the code.
+
+**Solution:** Changing all the media names to match their variable names.
+
+## Incorrect indentation:
+
+**Problem:** Having incorrect indentation on multiple occasions in loops and conditional statements outputting an indentation error.
+
+**Solution:** Using the tab button to move the code forward or moving the code back into its needed spacing.
+
+## Wrong path errors for invader:
+
+**Problem:** Media being loaded in using the wrong file type (jpg, png, wav) which the code didn't recognise in the name.
+
+**Solution:** Changing the original file type or the medias reference location in the code.
+
+## Infinite invader movement problem:
+
+**Problem:** I had written the invader movement twice making a duplication error. The code looked like this: _for inv in game.invaders:_
+    _inv.update()_
+
+_for inv in game.invaders:_
+    _inv.x += inv.speed * inv.direction_
+
+- This meant that the movement and update logic happens twice per frame.
+
+**Solution:** I cut the code down and removed the multiple update methods.
+
+## Player not taking damage from invader bullets:
+
+**Problem:** The invaders would shoot their bullets and the enemy bullets would collide with the players boundary coordinates but not demolish the bullet or take damage to the player. The problem was the bullets were not being appended to the enemy bullets list at the same time as the  code for bullet detection and life deduction wasn't in place correctly.
+
+- for bullet in enemy_bullets:
+    if bullet.rect.colliderect(player.rect):
+        player.health -= 1
+
+This code never ran as the bullets shot weren't being detected.
+
+**Solution:** To append the bullets to the list this simple code was needed.
+
+- _enemy_bullets.append(EnemyBullet(x, y))_
+
+### Broken invader speed:
+
+**Problem:** By the time the user reached any level after 5 the invaders speed would be x10 the speed it should and would bounce between the walls and off the screen in a matter of seconds. I was updating the speed on multiple occasions, firstly and correctly in the invader attributes selection like this: _0.5 + (level * 0.00005)_, but another 3 times after that but in this form: for inv in _game.invaders:_
+    _inv.x += inv.speed * inv.direction_
+    _inv.update()_.
+
+This made the speed have a massive speed spike at level 6 from 5.
+
+**Solution:** Only write the speed variables increase by level once in the program, doing so fixed the entire code and now works perfectly fine.
+
 
 # Functional testing:
 
