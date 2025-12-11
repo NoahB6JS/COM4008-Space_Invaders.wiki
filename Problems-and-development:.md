@@ -1,5 +1,10 @@
 # Problems and development:
 
+# Class reformation: 
+
+- The game class was full of way too many methods liek the creens and invader/player functions so by splitting it into multiple new ones it would make the code much smoother and less smelly.
+
+
 
 # Level progression problem
 
